@@ -55,11 +55,32 @@ const year = new Date().getFullYear();
     <section class="panel" id="work">
       <div class="panel-inner">
         <h2 class="panel-title">Selected work</h2>
-        <div class="work-list">
-          {projects.map((project, i) => (
-            <ProjectCard project={project} index={i} total={projects.length} />
-          ))}
-        </div>
+        <p class="work-intro">
+          Three stages, in the order they happened: the software that reads the images,
+          the rig that takes them, then the bench step that never needed a person.
+        </p>
+
+        {
+          projects.map((project) => (
+            <>
+              {project.band ? (
+                <figure class="band">
+                  <img
+                    src={project.band}
+                    alt={project.bandAlt ?? ''}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              ) : null}
+              <section class="stage">
+                <p class="stage-label">{project.stage}</p>
+                <p class="stage-dek">{project.stageDek}</p>
+                <ProjectCard project={project} index={0} total={projects.length} />
+              </section>
+            </>
+          ))
+        }
       </div>
     </section>
 
