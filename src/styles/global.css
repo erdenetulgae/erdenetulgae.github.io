@@ -333,6 +333,26 @@ a:hover {
   margin-bottom: 0;
 }
 
+/* ---- About plate ---- */
+.plate {
+  margin: 2.2rem 0 0;
+  max-width: 460px;
+}
+.plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+.plate figcaption {
+  margin-top: 0.55rem;
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
 /* ---- Notes ---- */
 .notes-list {
   list-style: none;

@@ -27,14 +27,6 @@ export const projects: Project[] = [
     imageAlt: 'The Raspberry Pi time-lapse microscope: a Pi Zero, camera module in a 3D-printed frame, and power board on a black enclosure',
   },
   {
-    title: 'Segmenting biofilms',
-    note: 'A computer-vision pipeline that pulls biofilm out of the background, so coverage and shape become numbers instead of guesses.',
-    tags: ['Python', 'OpenCV', 'deep learning'],
-    link: '#',
-    image: '',
-    imageAlt: 'Biofilm segmentation overlay',
-  },
-  {
     title: 'A labelling kiosk',
     note: "A Pi kiosk that prints solution labels and logs every one to SQL. Nobody should be hand-writing labels at 6pm, or losing track of what's in which tube.",
     tags: ['Raspberry Pi', 'Python', 'SQL', 'IoT'],
