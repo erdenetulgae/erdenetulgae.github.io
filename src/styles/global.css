@@ -450,6 +450,8 @@ a:hover {
 @media (max-width: 820px) {
   :root {
     --rail-w: 0px;
+    /* Two rows: name on top, nav beneath. One row overflows at 390px. */
+    --bar-h: 86px;
   }
   .rail {
     top: 0;
@@ -457,9 +459,10 @@ a:hover {
     right: 0;
     width: 100%;
     height: var(--bar-h);
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 0.45rem;
     padding: 0 1.1rem;
     background: var(--paper);
     border-right: none;
@@ -468,11 +471,13 @@ a:hover {
   .spine-wrap {
     flex-direction: row;
     align-items: center;
+    justify-content: space-between;
     gap: 0.75rem;
   }
   .spine {
     writing-mode: horizontal-tb;
     font-size: 0.66rem;
+    white-space: nowrap;
   }
   .mark-mn {
     writing-mode: horizontal-tb;
@@ -485,6 +490,7 @@ a:hover {
   .rail nav {
     flex-direction: row;
     gap: 0.9rem;
+    justify-content: space-between;
   }
   .rail nav a {
     font-size: 0.56rem;
