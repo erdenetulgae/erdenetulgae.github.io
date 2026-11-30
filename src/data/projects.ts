@@ -11,6 +11,8 @@ export interface Project {
   /** Path to an image in /public. Leave '' for a placeholder. */
   image?: string;
   imageAlt?: string;
+  /** Aspect ratio of the media frame, e.g. '4 / 5'. Defaults to 3 / 2. */
+  aspect?: string;
   /** Wide interlude image shown above this stage. */
   band?: string;
   bandAlt?: string;
@@ -35,9 +37,10 @@ export const projects: Project[] = [
     stage: 'Hardware automation',
     stageDek: 'Building the rig that takes them.',
     link: '#',
-    image: '/images/pi-microscope.webp',
+    image: '/images/macroscope.webp',
     imageAlt:
-      'The Raspberry Pi time-lapse microscope: a Pi Zero, camera module in a 3D-printed frame, and power board on a black enclosure',
+      'The macroscope: a black line silhouette of the Raspberry Pi imaging rig above a photograph of a 12-well plate under blue light',
+    aspect: '4 / 5',
     band: '/images/band-plates.webp',
     bandAlt: 'A 24-well plate under blue light, with GFP-expressing colonies in the wells',
   },
@@ -51,8 +54,5 @@ export const projects: Project[] = [
     image: '/images/label-output.webp',
     imageAlt:
       'A printed solution label from the kiosk, showing a QR code with the name, concentration and date',
-    band: '/images/band-bench.webp',
-    bandAlt:
-      'A working lab bench: petri dishes, a gas burner, pipettes and a prototype Raspberry Pi device',
   },
 ];

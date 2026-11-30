@@ -310,7 +310,7 @@ a:hover {
   background: #ddd2ba;
   border-bottom: 1px solid var(--rule);
   overflow: hidden;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: var(--media-aspect, 3 / 2);
   min-height: 0;
 }
 .project .media img {
