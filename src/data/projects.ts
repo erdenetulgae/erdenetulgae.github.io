@@ -40,11 +40,8 @@ export const projects: Project[] = [
     link: '#',
     image: '/images/macroscope.webp',
     imageAlt:
-      'The macroscope: a black line silhouette of the Raspberry Pi imaging rig above a photograph of a 12-well plate under blue light',
-    aspect: '4 / 5',
-    layout: 'side',
-    band: '/images/band-plates.webp',
-    bandAlt: 'A 24-well plate under blue light, with GFP-expressing colonies in the wells',
+      'The macroscope: a black line silhouette of the Raspberry Pi imaging rig, and a photograph of a 12-well plate under blue light',
+    aspect: '5 / 4',
   },
   {
     title: 'A labelling kiosk',
