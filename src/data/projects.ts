@@ -21,7 +21,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: 'Sporulation, at scale',
-    note: "Segmented mother cells and forespores across 96 deletion strains — Otsu for the easy calls, Omnipose where it got hard. Not perfect. Good enough to catch phenotypes the eye missed, and it saved hours of hand-labelling.",
+    note: "Segmented mother cells and forespores across 96 deletion strains. Otsu for the easy calls, Omnipose where it got hard. Not perfect. Good enough to catch phenotypes the eye missed, and it saved hours of hand-labelling.",
     tags: ['Python', 'Omnipose', 'scikit-image', 'NumPy'],
     stage: 'Software automation',
     stageDek: 'Making images countable.',
