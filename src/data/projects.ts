@@ -5,7 +5,7 @@ export interface Project {
   /** Stage of the arc this project belongs to. */
   stage: string;
   /** One line under the stage label. */
-  stageDek: string;
+  stageDek?: string;
   /** Repo link, write-up link, or '#' as a placeholder. */
   link?: string;
   /** Path to an image in /public. Leave '' for a placeholder. */
@@ -13,6 +13,8 @@ export interface Project {
   imageAlt?: string;
   /** Aspect ratio of the media frame, e.g. '4 / 5'. Defaults to 3 / 2. */
   aspect?: string;
+  /** 'side' puts the media beside the text instead of above it. */
+  layout?: string;
   /** Wide interlude image shown above this stage. */
   band?: string;
   bandAlt?: string;
@@ -21,7 +23,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: 'Sporulation, at scale',
-    note: "Segmented mother cells and forespores across 96 deletion strains. Otsu for the easy calls, Omnipose where it got hard. Not perfect. Good enough to catch phenotypes the eye missed, and it saved hours of hand-labelling.",
+    note: "Automated high-throughput phenotyping of fluorescence microscopy. Mother cells and forespores segmented across 96 deletion strains with Omnipose. Not perfect, but it caught phenotypes the eye missed.",
     tags: ['Python', 'Omnipose', 'scikit-image', 'NumPy'],
     stage: 'Software automation',
     stageDek: 'Making images countable.',
@@ -32,21 +34,21 @@ export const projects: Project[] = [
   },
   {
     title: 'A microscope from a Raspberry Pi',
-    note: 'A time-lapse imaging rig built from a Pi, a camera and 3D-printed parts. Cheap and a bit ugly, but built to run unattended, which is what a bench scientist actually needs.',
+    note: 'A prototype time-lapse imaging rig built from a Pi, a camera and 3D-printed parts that can run in a standard incubator and detect GFP.',
     tags: ['Raspberry Pi', 'Python', 'CAD', '3D printing'],
     stage: 'Hardware automation',
-    stageDek: 'Building the rig that takes them.',
     link: '#',
     image: '/images/macroscope.webp',
     imageAlt:
       'The macroscope: a black line silhouette of the Raspberry Pi imaging rig above a photograph of a 12-well plate under blue light',
     aspect: '4 / 5',
+    layout: 'side',
     band: '/images/band-plates.webp',
     bandAlt: 'A 24-well plate under blue light, with GFP-expressing colonies in the wells',
   },
   {
     title: 'A labelling kiosk',
-    note: "A Pi kiosk that prints solution labels and logs every one to SQL. Nobody should be hand-writing labels at 6pm, or losing track of what's in which tube.",
+    note: "A kiosk that prints solution labels and logs every one to SQL, for traceability and documentation.",
     tags: ['Raspberry Pi', 'Python', 'SQL', 'IoT'],
     stage: 'Bench workflow',
     stageDek: 'Removing a hand-written step.',

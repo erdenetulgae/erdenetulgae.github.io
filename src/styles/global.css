@@ -333,6 +333,28 @@ a:hover {
   flex-direction: column;
   gap: 0.55rem;
 }
+
+/* ---- Side layout: media beside the text, text on the left ---- */
+.project.side {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+  align-items: stretch;
+}
+.project.side .media {
+  grid-column: 2;
+  grid-row: 1;
+  border-bottom: none;
+  border-left: 1px solid var(--rule);
+}
+.project.side .body {
+  grid-column: 1;
+  grid-row: 1;
+}
+/* Anchor the tags and link to the foot of the column so it does not
+   read as a short block stranded beside a tall image. */
+.project.side .tags {
+  margin-top: auto;
+}
 .project .idx {
   font-family: var(--label);
   font-size: 0.68rem;
@@ -540,6 +562,18 @@ a:hover {
   }
   .project {
     grid-template-columns: 1fr;
+  }
+  .project.side {
+    grid-template-columns: 1fr;
+  }
+  .project.side .media,
+  .project.side .body {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .project.side .media {
+    border-left: none;
+    border-bottom: 1px solid var(--rule);
   }
   .project .media {
     border-right: none;

@@ -10,7 +10,10 @@ interface Props {
 const { project } = Astro.props;
 ---
 
-<article class="project" style={`--media-aspect: ${project.aspect ?? '3 / 2'}`}>
+<article
+  class={`project${project.layout === 'side' ? ' side' : ''}`}
+  style={`--media-aspect: ${project.aspect ?? '3 / 2'}`}
+>
   <div class="media">
     {
       project.image ? (

@@ -9,8 +9,8 @@ const year = new Date().getFullYear();
 <Layout>
   <aside class="rail">
     <div class="spine-wrap">
-      <div class="spine">Enkhboldyn Erdenetulga</div>
-      <div class="mark-mn" lang="mn-Mong" title="Enkhboldyn Erdenetulga in traditional Mongolian script">ᠡᠩᠬᠡᠪᠣᠯᠤᠳ ᠤᠨ ᠡᠷᠳᠡᠨᠡᠲᠤᠯᠭᠠ</div>
+      <div class="spine">Erdenetulga Enkhbold</div>
+      <div class="mark-mn" lang="mn-Mong" title="Erdenetulga Enkhbold in traditional Mongolian script">ᠡᠩᠬᠡᠪᠣᠯᠤᠳ ᠤᠨ ᠡᠷᠳᠡᠨᠡᠲᠤᠯᠭᠠ</div>
     </div>
     <nav>
       <a href="#hero" class="active">Intro</a>
@@ -55,10 +55,6 @@ const year = new Date().getFullYear();
     <section class="panel" id="work">
       <div class="panel-inner">
         <h2 class="panel-title">Selected work</h2>
-        <p class="work-intro">
-          Three stages, in the order they happened: the software that reads the images,
-          the rig that takes them, then the bench step that never needed a person.
-        </p>
 
         {
           projects.map((project) => (
@@ -75,7 +71,7 @@ const year = new Date().getFullYear();
               ) : null}
               <section class="stage">
                 <p class="stage-label">{project.stage}</p>
-                <p class="stage-dek">{project.stageDek}</p>
+                {project.stageDek ? <p class="stage-dek">{project.stageDek}</p> : null}
                 <ProjectCard project={project} index={0} total={projects.length} />
               </section>
             </>
@@ -135,7 +131,7 @@ const year = new Date().getFullYear();
           <a href="https://github.com/erdenetulgae" target="_blank" rel="noopener">github.com/erdenetulgae</a>
           <a href="https://linkedin.com/in/erkae" target="_blank" rel="noopener">linkedin.com/in/erkae</a>
         </div>
-        <p class="foot">© {year} Enkhboldyn Erdenetulga</p>
+        <p class="foot">© {year} Erdenetulga Enkhbold</p>
       </div>
     </section>
   </main>
