@@ -30,7 +30,7 @@ export const projects: Project[] = [
     link: '#',
     image: '/images/segmentation-overlay.webp',
     imageAlt:
-      'Segmentation overlay of single cells from fluorescence microscopy, with major and minor axes measured',
+      'Schematic of the segmentation output: cell masks with major and minor axes and centroids marked',
   },
   {
     title: 'A microscope from a Raspberry Pi',
