@@ -22,15 +22,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: 'Sporulation, at scale',
-    note: "Contributed the segmentation pipeline for a 96-strain fluorescence microscopy screen. Automated high-throughput phenotyping of mother cells and forespores, segmented with Omnipose. Not perfect, but it caught phenotypes the eye missed.",
+    title: 'Segmentation, at scale',
+    note: "Contributed the segmentation pipeline for an automated high-throughput phenotyping screen. Single cells segmented from fluorescence microscopy with Omnipose. Not perfect, but it caught phenotypes the eye missed.",
     tags: ['Python', 'Omnipose', 'scikit-image', 'NumPy'],
     stage: 'Software automation',
     stageDek: 'Making images countable.',
     link: '#',
     image: '/images/segmentation-overlay.webp',
     imageAlt:
-      'Segmentation overlay of B. subtilis mother cells and forespores, with major and minor axes measured',
+      'Segmentation overlay of single cells from fluorescence microscopy, with major and minor axes measured',
   },
   {
     title: 'A microscope from a Raspberry Pi',
