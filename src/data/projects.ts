@@ -23,7 +23,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: 'Sporulation, at scale',
-    note: "Automated high-throughput phenotyping of fluorescence microscopy. Mother cells and forespores segmented across 96 deletion strains with Omnipose. Not perfect, but it caught phenotypes the eye missed.",
+    note: "Contributed the segmentation pipeline for a 96-strain fluorescence microscopy screen. Automated high-throughput phenotyping of mother cells and forespores, segmented with Omnipose. Not perfect, but it caught phenotypes the eye missed.",
     tags: ['Python', 'Omnipose', 'scikit-image', 'NumPy'],
     stage: 'Software automation',
     stageDek: 'Making images countable.',
